@@ -3489,6 +3489,20 @@
     "agencyName": "Nieruchomości Tectum",
     "fetchedAt": "2026-11-15T12:11:39.922Z"
   },
+  "26405259": {
+    "agentSlug": null,
+    "agencyName": null,
+    "isPrivate": true,
+    "fetchedAt": "2026-12-06T12:50:01.576Z",
+    "reason": "no-agent-link"
+  },
+  "26405260": {
+    "agentSlug": null,
+    "agencyName": null,
+    "isPrivate": true,
+    "fetchedAt": "2026-12-06T12:50:07.214Z",
+    "reason": "no-agent-link"
+  },
   "26406012": {
     "agentSlug": null,
     "agencyName": null,
@@ -3670,7 +3684,7 @@
     "agentSlug": null,
     "agencyName": null,
     "isPrivate": true,
-    "fetchedAt": "2026-11-01T10:56:38.218Z",
+    "fetchedAt": "2026-12-06T12:47:31.773Z",
     "reason": "no-agent-link"
   },
   "26527974": {
@@ -4042,7 +4056,7 @@
     "agentSlug": null,
     "agencyName": null,
     "isPrivate": true,
-    "fetchedAt": "2026-09-20T08:58:42.001Z",
+    "fetchedAt": "2026-12-06T12:48:12.390Z",
     "reason": "no-agent-link"
   },
   "26717263": {
@@ -4084,7 +4098,7 @@
     "agentSlug": null,
     "agencyName": null,
     "isPrivate": true,
-    "fetchedAt": "2026-11-01T10:58:02.235Z",
+    "fetchedAt": "2026-12-06T12:49:46.911Z",
     "reason": "no-agent-link"
   },
   "26734892": {
@@ -4098,26 +4112,26 @@
     "agentSlug": null,
     "agencyName": null,
     "isPrivate": true,
-    "fetchedAt": "2026-11-01T10:58:08.928Z",
+    "fetchedAt": "2026-12-06T12:49:54.643Z",
     "reason": "no-agent-link"
   },
   "26741171": {
     "agentSlug": null,
     "agencyName": null,
     "isPrivate": true,
-    "fetchedAt": "2026-11-01T10:56:02.895Z",
+    "fetchedAt": "2026-12-06T12:47:04.292Z",
     "reason": "no-agent-link"
   },
   "26741218": {
     "agentSlug": "agnieszka-mysiak",
     "agencyName": "Nieruchomości Tectum",
-    "fetchedAt": "2026-11-01T10:56:59.505Z"
+    "fetchedAt": "2026-12-06T12:47:59.625Z"
   },
   "26742644": {
     "agentSlug": null,
     "agencyName": null,
     "isPrivate": true,
-    "fetchedAt": "2026-11-01T10:57:36.032Z",
+    "fetchedAt": "2026-12-06T12:49:05.505Z",
     "reason": "no-agent-link"
   },
   "26748128": {
@@ -4327,12 +4341,12 @@
   "26829195": {
     "agentSlug": "krystian-kedzia",
     "agencyName": "FWK Nieruchomości",
-    "fetchedAt": "2026-11-01T10:57:21.404Z"
+    "fetchedAt": "2026-12-06T12:49:11.888Z"
   },
   "26829690": {
     "agentSlug": "renata-wegrzynowska",
     "agencyName": "NIERUCHOMOŚCI APARTAMENT Sp. Z o. O.",
-    "fetchedAt": "2026-11-01T10:57:49.491Z"
+    "fetchedAt": "2026-12-06T12:49:26.482Z"
   },
   "26831044": {
     "agentSlug": "izabela-polcyn",
@@ -4343,21 +4357,21 @@
     "agentSlug": null,
     "agencyName": null,
     "isPrivate": true,
-    "fetchedAt": "2026-11-01T10:56:24.301Z",
+    "fetchedAt": "2026-12-06T12:47:11.336Z",
     "reason": "no-agent-link"
   },
   "26831702": {
     "agentSlug": null,
     "agencyName": null,
     "isPrivate": true,
-    "fetchedAt": "2026-11-01T10:56:52.994Z",
+    "fetchedAt": "2026-12-06T12:47:52.033Z",
     "reason": "no-agent-link"
   },
   "26835760": {
     "agentSlug": null,
     "agencyName": null,
     "isPrivate": true,
-    "fetchedAt": "2026-11-01T10:57:14.366Z",
+    "fetchedAt": "2026-12-06T12:48:32.475Z",
     "reason": "no-agent-link"
   },
   "26836650": {
@@ -4589,7 +4603,7 @@
     "agentSlug": null,
     "agencyName": null,
     "isPrivate": true,
-    "fetchedAt": "2026-11-01T10:55:33.798Z",
+    "fetchedAt": "2026-12-06T12:46:28.754Z",
     "reason": "no-agent-link"
   },
   "26907494": {
@@ -4603,7 +4617,7 @@
     "agentSlug": null,
     "agencyName": null,
     "isPrivate": true,
-    "fetchedAt": "2026-11-01T10:55:55.343Z",
+    "fetchedAt": "2026-12-06T12:46:57.068Z",
     "reason": "no-agent-link"
   },
   "26910169": {
@@ -4989,29 +5003,29 @@
   "26990926": {
     "agentSlug": "marta-janusz",
     "agencyName": "DAN - DOM Danuta Majchrzak",
-    "fetchedAt": "2026-11-01T10:55:41.173Z"
+    "fetchedAt": "2026-12-06T12:46:49.861Z"
   },
   "26992701": {
     "agentSlug": null,
     "agencyName": null,
     "isPrivate": true,
-    "fetchedAt": "2026-11-01T10:57:29.131Z",
+    "fetchedAt": "2026-12-06T12:48:59.563Z",
     "reason": "no-agent-link"
   },
   "26994544": {
     "agentSlug": "krystian-kedzia",
     "agencyName": "FWK Nieruchomości",
-    "fetchedAt": "2026-11-01T10:57:55.475Z"
+    "fetchedAt": "2026-12-06T12:49:34.037Z"
   },
   "26995451": {
     "agentSlug": "agnieszka-mysiak",
     "agencyName": "Nieruchomości Tectum",
-    "fetchedAt": "2026-11-01T10:56:16.990Z"
+    "fetchedAt": "2026-12-06T12:47:18.690Z"
   },
   "26997958": {
     "agentSlug": "alina-krupecka",
     "agencyName": "NIERUCHOMOŚCI APARTAMENT Sp. Z o. O.",
-    "fetchedAt": "2026-11-01T10:56:45.531Z"
+    "fetchedAt": "2026-12-06T12:47:39.230Z"
   },
   "26999309": {
     "agentSlug": null,
@@ -5122,7 +5136,7 @@
     "agentSlug": null,
     "agencyName": null,
     "isPrivate": true,
-    "fetchedAt": "2026-10-11T11:12:26.619Z",
+    "fetchedAt": "2026-12-06T12:48:19.598Z",
     "reason": "no-agent-link"
   },
   "27012332": {
@@ -5260,14 +5274,14 @@
     "agentSlug": null,
     "agencyName": null,
     "isPrivate": true,
-    "fetchedAt": "2026-11-01T10:56:30.634Z",
+    "fetchedAt": "2026-12-06T12:47:25.993Z",
     "reason": "no-agent-link"
   },
   "27080775": {
     "agentSlug": null,
     "agencyName": null,
     "isPrivate": true,
-    "fetchedAt": "2026-11-01T10:57:42.558Z",
+    "fetchedAt": "2026-12-06T12:49:39.890Z",
     "reason": "no-agent-link"
   },
   "27092424": {
@@ -5440,6 +5454,56 @@
     "agencyName": null,
     "isPrivate": true,
     "fetchedAt": "2026-11-29T12:50:19.396Z",
+    "reason": "no-agent-link"
+  },
+  "27165677": {
+    "agentSlug": "agnieszka-mysiak",
+    "agencyName": "Nieruchomości Tectum",
+    "fetchedAt": "2026-12-06T12:47:46.430Z"
+  },
+  "27167246": {
+    "agentSlug": null,
+    "agencyName": null,
+    "isPrivate": true,
+    "fetchedAt": "2026-12-06T12:48:05.857Z",
+    "reason": "no-agent-link"
+  },
+  "27168799": {
+    "agentSlug": null,
+    "agencyName": null,
+    "isPrivate": true,
+    "fetchedAt": "2026-12-06T12:48:26.429Z",
+    "reason": "no-agent-link"
+  },
+  "27169694": {
+    "agentSlug": "alina-krupecka",
+    "agencyName": "NIERUCHOMOŚCI APARTAMENT Sp. Z o. O.",
+    "fetchedAt": "2026-12-06T12:46:41.782Z"
+  },
+  "27170017": {
+    "agentSlug": "krystian-kedzia",
+    "agencyName": "FWK Nieruchomości",
+    "fetchedAt": "2026-12-06T12:48:52.404Z"
+  },
+  "27173476": {
+    "agentSlug": null,
+    "agencyName": null,
+    "isPrivate": true,
+    "fetchedAt": "2026-12-06T12:48:45.460Z",
+    "reason": "no-agent-link"
+  },
+  "27174772": {
+    "agentSlug": null,
+    "agencyName": null,
+    "isPrivate": true,
+    "fetchedAt": "2026-12-06T12:48:38.478Z",
+    "reason": "no-agent-link"
+  },
+  "27175505": {
+    "agentSlug": null,
+    "agencyName": null,
+    "isPrivate": true,
+    "fetchedAt": "2026-12-06T12:46:34.927Z",
     "reason": "no-agent-link"
   }
 }
